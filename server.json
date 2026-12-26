@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ABTdomain/ctapi",
+  "title": "CTapi.io",
+  "description": "Certificate Transparency search: a hostname's valid certificates, or look up a fingerprint.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ctapi.io/mcp",
+  "repository": {
+    "url": "https://github.com/ABTdomain/ctapi-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://ctapi.io/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ctapi.io/mcp"
+    }
+  ]
+}
